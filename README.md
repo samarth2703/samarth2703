@@ -88,28 +88,6 @@ I'm passionate about cybersecurity, coding, and building smart solutions using A
 
 ---
 
-<table border="0" cellspacing="0" cellpadding="0">
-<tr>
-
-<td width="50%" valign="top">
-
-| ⚔️ Skills | 🌐 Level |
-|------------|----------|
-| Hacking | ████████░░ 80% |
-| Python | ██████░░░░ 60% |
-| C / C++ | █████░░░░░ 50% |
-| Prompt Engineering | █████████░ 90% |
-
-</td>
-
-<td width="50%" align="center">
-<img src="skills.png" width="420">
-</td>
-
-</tr>
-</table>
-
----
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
